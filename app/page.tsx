@@ -445,6 +445,18 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <footer className={`mt-12 pb-4 text-center text-sm ${theme.mutedText}`}>
+          Built by{" "}
+          <a
+            href="https://www.linkedin.com/in/charlesamaya"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-cyan-700 underline underline-offset-2 hover:text-cyan-800"
+          >
+            Charles Amaya
+          </a>
+        </footer>
       </div>
     </main>
   );
